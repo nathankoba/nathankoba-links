@@ -1,0 +1,941 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nathan Koba | Links Oficiais</title>
+  <meta name="description" content="Nathan Koba — Estrategista, Mentor e Consultor Empresarial. Diagnóstico Estratégico Método Koba, Consultoria & Mentoria, Palestras e Podcast." />
+  <meta name="theme-color" content="#000000" />
+
+  <!-- Fontes (mesmo padrão tipográfico da referência) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #000000;
+      --text: #ffffff;
+      --muted: rgba(255, 255, 255, 0.72);
+      --border: rgba(255, 255, 255, 0.18);
+      --border-strong: rgba(255, 255, 255, 0.55);
+      --gold: #d9a452;
+      --red: #e51923;
+      --card-radius: 14px;
+      --max-banner: 616px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* ================= HERO / TOPO ================= */
+    .hero {
+      position: relative;
+      width: 100%;
+      background-color: #000000;
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      position: relative;
+      max-width: 1120px;
+      margin: 0 auto;
+      min-height: 500px;
+      display: flex;
+      align-items: center;
+      padding: 40px 28px 30px;
+    }
+
+    /* Imagem de fundo do topo (desktop alinhada à direita, igual referência) */
+    .hero-bg {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: 56%;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 6%;
+      display: block;
+    }
+
+    /* Degradês para fundir perfeitamente a foto ao preto sólido */
+    .hero-bg::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(90deg, #000000 0%, rgba(0, 0, 0, 0.78) 16%, rgba(0, 0, 0, 0.08) 44%, rgba(0, 0, 0, 0.12) 82%, #000000 100%),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, rgba(0, 0, 0, 0) 28%, rgba(0, 0, 0, 0.65) 78%, #000000 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: 52%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 26px;
+      padding-left: 16px;
+    }
+
+    /* Logotipo branco estilo autoridade */
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .brand-mark {
+      width: 72px;
+      height: 82px;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 54px;
+      line-height: 0.92;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    .brand-name span {
+      display: block;
+    }
+
+    /* Barra de ícones sociais + botão outline */
+    .social-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .social-icons {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      color: #ffffff;
+      transition: transform 0.22s ease, opacity 0.22s ease;
+    }
+
+    .social-link:hover {
+      transform: scale(1.18);
+      opacity: 0.9;
+    }
+
+    .social-link svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 36px;
+      padding: 0 22px;
+      border: 1px solid rgba(255, 255, 255, 0.72);
+      border-radius: 3px;
+      background: rgba(0, 0, 0, 0.35);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: transform 0.22s ease, background-color 0.22s ease, border-color 0.22s ease;
+      white-space: nowrap;
+    }
+
+    .btn-outline:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.12);
+      border-color: #ffffff;
+    }
+
+    /* ================= CONTEÚDO / BANNERS ================= */
+    .main-section {
+      position: relative;
+      z-index: 3;
+      max-width: var(--max-banner);
+      margin: -22px auto 0;
+      padding: 0 18px 56px;
+    }
+
+    .intro-caption {
+      text-align: center;
+      font-size: 15px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 22px;
+      letter-spacing: 0.01em;
+    }
+
+    .banners-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* Card base dos banners (com animação de entrada e flutuação no hover) */
+    .banner-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 100%;
+      min-height: 156px;
+      border-radius: var(--card-radius);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      background-color: #0b0b0c;
+      opacity: 0;
+      transform: translateY(18px);
+      transition:
+        opacity 0.65s ease,
+        transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.28s ease,
+        box-shadow 0.28s ease;
+      will-change: transform, opacity;
+    }
+
+    .banner-card.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .banner-card.is-visible:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.42);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.7);
+    }
+
+    .banner-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+      z-index: 0;
+    }
+
+    .banner-card:hover .banner-bg {
+      transform: scale(1.03);
+    }
+
+    .banner-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    .banner-inner {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      padding: 22px 28px;
+    }
+
+    /* --- BANNER 1: DIAGNÓSTICO ESTRATÉGICO --- */
+    .banner-diagnostico .banner-overlay {
+      background: linear-gradient(90deg, rgba(4, 14, 24, 0.92) 0%, rgba(6, 20, 34, 0.72) 55%, rgba(0, 0, 0, 0.48) 100%);
+    }
+
+    .banner-diagnostico .banner-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 4px;
+    }
+
+    .banner-kicker {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .banner-title-xl {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 48px;
+      line-height: 0.98;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+      text-transform: uppercase;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.65);
+    }
+
+    .banner-title-xl .thin {
+      font-size: 32px;
+      font-weight: 400;
+      opacity: 0.92;
+      margin-right: 6px;
+    }
+
+    .banner-sub {
+      font-size: 12.5px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.78);
+      margin-top: 2px;
+    }
+
+    /* --- BANNER 2: CONSULTORIA & MENTORIA (Nathan à esquerda, texto à direita) --- */
+    .banner-mentoria {
+      background-color: #050505;
+    }
+
+    .banner-mentoria .banner-bg {
+      width: 48%;
+      right: auto;
+      object-fit: cover;
+      object-position: center 10%;
+    }
+
+    .banner-mentoria .banner-overlay {
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.22) 28%, rgba(0, 0, 0, 0.92) 44%, #000000 54%, #000000 100%);
+    }
+
+    .banner-mentoria .banner-inner {
+      display: flex;
+      justify-content: flex-end;
+      padding: 22px 30px;
+    }
+
+    .banner-mentoria-text {
+      width: 56%;
+      text-align: left;
+    }
+
+    .banner-mentoria-text .eyebrow {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 24px;
+      letter-spacing: 0.04em;
+      color: rgba(255, 255, 255, 0.92);
+      line-height: 1.05;
+    }
+
+    .banner-mentoria-text .headline {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 42px;
+      line-height: 0.94;
+      letter-spacing: 0.02em;
+      color: #f3d5a5;
+      text-transform: uppercase;
+    }
+
+    /* --- BANNER 3: PALESTRAS & TREINAMENTOS (estilo palco azul-escuro) --- */
+    .banner-palestras {
+      background: radial-gradient(circle at 50% 25%, #16304c 0%, #091321 55%, #04070c 100%);
+    }
+
+    .banner-palestras .banner-overlay {
+      background: radial-gradient(circle at center, rgba(6, 18, 34, 0.56) 0%, rgba(2, 6, 14, 0.88) 100%);
+    }
+
+    .banner-palestras .banner-inner {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* --- BANNER 4: PODCAST (Card claro com tarja vermelha "agora!" + capa real) --- */
+    .banner-podcast {
+      background-color: #ececec;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #111111;
+      min-height: 162px;
+    }
+
+    .banner-podcast .banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 16px 18px 16px 24px;
+    }
+
+    .podcast-copy {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .podcast-badge-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #141414;
+      margin-bottom: 8px;
+    }
+
+    .podcast-badge-red {
+      display: inline-block;
+      background-color: var(--red);
+      color: #ffffff;
+      padding: 2px 7px;
+      border-radius: 3px;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.02em;
+    }
+
+    .podcast-title {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      line-height: 1.24;
+      color: #0e0e0e;
+      margin-bottom: 6px;
+    }
+
+    .podcast-meta {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #4f4f4f;
+    }
+
+    .podcast-thumb-wrap {
+      width: 215px;
+      height: 122px;
+      border-radius: 10px;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+      border: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .podcast-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+
+    .banner-podcast:hover .podcast-thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    /* --- BANNER 5: BASTIDORES NA PRÁTICA (Reels Instagram) --- */
+    .banner-pratica {
+      background: linear-gradient(115deg, #2a0c0e 0%, #591117 42%, #130809 100%);
+    }
+
+    .banner-pratica .banner-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 22px 26px;
+    }
+
+    .pratica-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .pratica-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 34px;
+      line-height: 1;
+      letter-spacing: 0.03em;
+      color: #ffffff;
+    }
+
+    .pratica-desc {
+      font-size: 12.5px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    .pratica-arrow {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.25s ease, background-color 0.25s ease;
+    }
+
+    .banner-pratica:hover .pratica-arrow {
+      transform: translateX(4px);
+      background-color: rgba(255, 255, 255, 0.14);
+    }
+
+    /* ================= RODAPÉ ================= */
+    .footer {
+      max-width: var(--max-banner);
+      margin: 0 auto;
+      padding: 8px 18px 42px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.6);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 22px;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .footer-links button {
+      background: none;
+      border: none;
+      color: rgba(255, 255, 255, 0.65);
+      font-family: inherit;
+      font-size: 12px;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    .footer-links button:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    /* ================= MODAL LEGAL (Privacidade / Termos) ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #111113;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 14px;
+      max-width: 520px;
+      width: 100%;
+      padding: 26px;
+      color: #ffffff;
+    }
+
+    .modal-box h2 {
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .modal-box p {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.78);
+      margin-bottom: 16px;
+    }
+
+    .modal-close {
+      background: #ffffff;
+      color: #000000;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    /* ================= RESPONSIVO CELULAR (igual referência) ================= */
+    @media (max-width: 767px) {
+      .hero-inner {
+        min-height: 440px;
+        align-items: flex-end;
+        justify-content: center;
+        padding: 250px 18px 26px;
+      }
+
+      .hero-bg {
+        width: 100%;
+      }
+
+      .hero-bg img {
+        object-position: center 12%;
+      }
+
+      .hero-bg::before {
+        background:
+          linear-gradient(180deg, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.25) 42%, rgba(0, 0, 0, 0.88) 76%, #000000 100%);
+      }
+
+      .hero-content {
+        width: 100%;
+        align-items: center;
+        text-align: center;
+        padding-left: 0;
+        gap: 20px;
+      }
+
+      .brand-lockup {
+        gap: 12px;
+      }
+
+      .brand-mark {
+        width: 50px;
+        height: 58px;
+      }
+
+      .brand-name {
+        font-size: 38px;
+        text-align: left;
+      }
+
+      .social-row {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      /* Igual ao Joel Jota: oculta a frase introdutória no celular */
+      .intro-caption {
+        display: none;
+      }
+
+      .main-section {
+        margin-top: 8px;
+        padding: 0 18px 44px;
+      }
+
+      .banner-card {
+        min-height: 132px;
+      }
+
+      .banner-title-xl {
+        font-size: 36px;
+      }
+
+      .banner-title-xl .thin {
+        font-size: 24px;
+      }
+
+      .banner-mentoria .banner-inner {
+        padding: 20px 18px 22px;
+      }
+
+      .banner-mentoria-text {
+        width: 58%;
+      }
+
+      .banner-mentoria-text .eyebrow {
+        font-size: 18px;
+      }
+
+      .banner-mentoria-text .headline {
+        font-size: 30px;
+      }
+
+      .banner-podcast .banner-inner {
+        padding: 14px 14px 14px 16px;
+        gap: 12px;
+      }
+
+      .podcast-title {
+        font-size: 13.5px;
+      }
+
+      .podcast-thumb-wrap {
+        width: 146px;
+        height: auto;
+        aspect-ratio: 16 / 9;
+      }
+
+      .pratica-title {
+        font-size: 26px;
+      }
+
+      .footer {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= TOPO / HERO ================= -->
+  <header class="hero">
+    <div class="hero-bg">
+      <img src="assets/hero-nathan-real.png" alt="Nathan Koba — Estrategista e Mentor Empresarial" />
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <!-- Logotipo geométrico branco NK + NATHAN KOBA -->
+        <div class="brand-lockup">
+          <svg class="brand-mark" viewBox="0 0 72 82" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6 6H30V35L52 6H70L42 42L70 76H50L30 50V76H6V6Z" fill="#FFFFFF" />
+            <path d="M6 6H24L6 28V6Z" fill="#FFFFFF" />
+          </svg>
+          <div class="brand-name">
+            <span>NATHAN</span>
+            <span>KOBA</span>
+          </div>
+        </div>
+
+        <!-- Redes sociais + Botão Outline -->
+        <div class="social-row">
+          <div class="social-icons">
+            <!-- Instagram -->
+            <a class="social-link" href="https://www.instagram.com/onathankoba/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Nathan Koba">
+              <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <!-- YouTube -->
+            <a class="social-link" href="https://www.youtube.com/watch?v=wJtMc6hiIfM" data-link="youtube" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <!-- Spotify -->
+            <a class="social-link" href="#diagnostico" data-link="spotify" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
+              <svg viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.72 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a class="social-link" href="#diagnostico" data-link="linkedin" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <!-- TikTok -->
+            <a class="social-link" href="#diagnostico" data-link="tiktok" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+              <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            </a>
+          </div>
+
+          <a class="btn-outline" href="#diagnostico" data-link="site">FALAR COMIGO</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= LISTA DE BANNERS ================= -->
+  <main class="main-section">
+    <p class="intro-caption">Clique e faça parte dos nossos projetos:</p>
+
+    <div class="banners-stack">
+
+      <!-- BANNER 1: DIAGNÓSTICO ESTRATÉGICO -->
+      <a id="diagnostico" class="banner-card banner-diagnostico" href="#" data-link="diagnostico" target="_blank" rel="noopener noreferrer">
+        <img class="banner-bg" src="assets/banner-diagnostico.jpg" alt="Diagnóstico Estratégico Método Koba" />
+        <div class="banner-overlay"></div>
+        <div class="banner-inner">
+          <span class="banner-kicker">MÉTODO KOBA</span>
+          <div class="banner-title-xl">
+            <span class="thin">SOLICITE SEU</span>DIAGNÓSTICO ESTRATÉGICO
+          </div>
+          <p class="banner-sub">Análise profunda de operação, vendas e escala para empresas consolidadas</p>
+        </div>
+      </a>
+
+      <!-- BANNER 2: CONSULTORIA & MENTORIA -->
+      <a class="banner-card banner-mentoria" href="#" data-link="mentoria" target="_blank" rel="noopener noreferrer">
+        <img class="banner-bg" src="assets/mentoria-nathan-real.png" alt="Consultoria e Mentoria Empresarial com Nathan Koba" />
+        <div class="banner-overlay"></div>
+        <div class="banner-inner">
+          <div class="banner-mentoria-text">
+            <div class="eyebrow">SAIBA MAIS SOBRE</div>
+            <div class="headline">CONSULTORIA &amp; MENTORIA</div>
+            <p class="banner-sub">Direcionamento contínuo e acompanhamento da sua equipe</p>
+          </div>
+        </div>
+      </a>
+
+      <!-- BANNER 3: PALESTRAS & TREINAMENTOS -->
+      <a class="banner-card banner-palestras" href="#" data-link="palestras" target="_blank" rel="noopener noreferrer">
+        <img class="banner-bg" src="assets/banner-palestras.jpg" alt="Palestras e Treinamentos Empresariais" onerror="this.style.display='none'" />
+        <div class="banner-overlay"></div>
+        <div class="banner-inner">
+          <span class="banner-kicker">EVENTOS &amp; CAPACITAÇÃO</span>
+          <div class="banner-title-xl">
+            <span class="thin">CONTRATE</span>PALESTRAS &amp; TREINAMENTOS
+          </div>
+          <p class="banner-sub">Cultura de dados, vendas e crescimento previsível para o seu time</p>
+        </div>
+      </a>
+
+      <!-- BANNER 4: PODCAST (Card Claro Estilo Joel Jota) -->
+      <a class="banner-card banner-podcast" href="https://www.youtube.com/watch?v=wJtMc6hiIfM" target="_blank" rel="noopener noreferrer">
+        <div class="banner-inner">
+          <div class="podcast-copy">
+            <div class="podcast-badge-line">
+              <span>Assista</span>
+              <span class="podcast-badge-red">agora!</span>
+            </div>
+            <h2 class="podcast-title">Como Usar a Cultura de Growth e os Dados Para Escalar Negócios</h2>
+            <div class="podcast-meta">Podcast Marcelo Mendes • Episódio 11</div>
+          </div>
+          <div class="podcast-thumb-wrap">
+            <img src="assets/podcast-thumb.jpg" alt="Episódio 11 — Podcast Marcelo Mendes com Nathan Koba" />
+          </div>
+        </div>
+      </a>
+
+      <!-- BANNER 5: BASTIDORES NA PRÁTICA (Reels Instagram) -->
+      <a class="banner-card banner-pratica" href="https://www.instagram.com/p/Dez23QztqZj/" target="_blank" rel="noopener noreferrer">
+        <div class="banner-inner">
+          <div>
+            <span class="pratica-pill">Mentoria na Prática • Instagram</span>
+            <div class="pratica-title">BASTIDORES DA NEXO MENTORIA EMPRESARIAL</div>
+            <p class="pratica-desc">Veja como conduzimos briefings reais de CRM, funil e vendas com empresas.</p>
+          </div>
+          <div class="pratica-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </div>
+        </div>
+      </a>
+
+    </div>
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="footer">
+    <div>© Copyright 2026 Nathan Koba. Todos os direitos reservados.</div>
+    <div class="footer-links">
+      <button type="button" onclick="openModal('privacidade')">Política de Privacidade</button>
+      <button type="button" onclick="openModal('termos')">Termos e Condições de Uso</button>
+    </div>
+  </footer>
+
+  <!-- Modal simples para Política de Privacidade e Termos -->
+  <div id="legalModal" class="modal-backdrop" onclick="if(event.target === this) closeModal()">
+    <div class="modal-box">
+      <h2 id="modalTitle"></h2>
+      <p id="modalBody"></p>
+      <button type="button" class="modal-close" onclick="closeModal()">Fechar</button>
+    </div>
+  </div>
+
+  <script>
+    // =====================================================================
+    // LINKS FÁCEIS DE ATUALIZAR — Basta colar seus links oficiais abaixo
+    // =====================================================================
+    const MEUS_LINKS = {
+      site:        "https://wa.me/5511953347760?text=Ol%C3%A1%20Nathan!%20Vim%20pelo%20seu%20link%20da%20bio%20e%20quero%20conversar%20sobre%20como%20aplicar%20o%20M%C3%A9todo%20Koba%20na%20minha%20empresa.",
+      diagnostico: "https://wa.me/5511953347760?text=Ol%C3%A1%20Nathan!%20Quero%20solicitar%20o%20Diagn%C3%B3stico%20Estrat%C3%A9gico%20do%20M%C3%A9todo%20Koba%20para%20a%20minha%20empresa.",
+      mentoria:    "https://wa.me/5511953347760?text=Ol%C3%A1%20Nathan!%20Quero%20saber%20mais%20sobre%20a%20Consultoria%20%26%20Mentoria%20Empresarial%20para%20a%20minha%20equipe.",
+      palestras:   "https://wa.me/5511953347760?text=Ol%C3%A1%20Nathan!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20Palestras%20e%20Treinamentos%20Empresariais.",
+      youtube:     "https://www.youtube.com/watch?v=wJtMc6hiIfM",
+      spotify:     "https://www.instagram.com/onathankoba/",
+      linkedin:    "https://www.instagram.com/onathankoba/",
+      tiktok:      "https://www.instagram.com/onathankoba/"
+    };
+
+    document.querySelectorAll('[data-link]').forEach(el => {
+      const key = el.getAttribute('data-link');
+      if (MEUS_LINKS[key]) el.setAttribute('href', MEUS_LINKS[key]);
+    });
+
+    // Animação suave de entrada dos banners (fade-in ao rolar, igual à referência)
+    const cards = document.querySelectorAll('.banner-card');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, idx) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('is-visible'), idx * 90);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    cards.forEach(card => observer.observe(card));
+
+    // Modal de Privacidade e Termos
+    const legalTexts = {
+      privacidade: {
+        title: "Política de Privacidade",
+        body: "Esta página oficial de links de Nathan Koba não coleta nem armazena dados pessoais sensíveis diretamente. Ao clicar em formulários externos ou canais de atendimento (como WhatsApp, YouTube ou Instagram), o tratamento de dados segue as políticas das respectivas plataformas e da LGPD (Lei nº 13.709/2018)."
+      },
+      termos: {
+        title: "Termos e Condições de Uso",
+        body: "Todo o conteúdo, marca, identidade visual e materiais vinculados a esta página pertencem a Nathan Koba / Método Koba. O uso desta página destina-se exclusivamente ao acesso aos canais oficiais, conteúdos, aplicações de diagnóstico, consultoria, mentoria e contratação de palestras."
+      }
+    };
+
+    function openModal(type) {
+      document.getElementById('modalTitle').textContent = legalTexts[type].title;
+      document.getElementById('modalBody').textContent = legalTexts[type].body;
+      document.getElementById('legalModal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('legalModal').classList.remove('open');
+    }
+  </script>
+<!-- Simple Analytics - 100% privacy-first analytics -->
+<script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<noscript><img src="https://queue.simpleanalyticscdn.com/noscript.gif" alt="" referrerpolicy="no-referrer-when-downgrade" /></noscript>
+</body>
+</html>
+
